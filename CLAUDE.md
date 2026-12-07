@@ -40,6 +40,7 @@
 - **3D 명함:** 텍스처는 `#biz-preview`·`#biz-back`을 html2canvas로 그린 것(내용 바뀌면 `card:rendered`로 다시 그림). 3D가 켜지면 DOM 명함은 `clip`으로 숨기되 크기는 유지 — PNG 저장은 계속 DOM에서
 
 ## 변경 핵심 이력
+- 2026-12-07: 예외 처리 — `normalizeCard`로 응답 검증(핵심 company·title·slogan·bio 없으면 실패, 부가 항목은 숨김), `callGeminiText` 한국어 오류·45초 제한·코드펜스 제거·`x-goog-api-key` 헤더, 결과 화면 근처 `#result-msg` 안내, PNG 저장 try/finally, 사진 형식 검사
 - 2026-11-19: three.js 3D 명함(뒤집기·좌우 밀기·기울여 보기) + html2canvas 글자 처짐 보정
 - 2026-04-19: 초기 출시 → MBTI 10문항 + 강점 자동 입력 → 3D 플립 카드 → 프로필 사진 업로드 + 사이드바 확장 → 이름 fake bold 수정
 
